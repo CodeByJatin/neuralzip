@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.env
+weights.pth
+*.nzip
+*_restored.png
+.DS_Store
